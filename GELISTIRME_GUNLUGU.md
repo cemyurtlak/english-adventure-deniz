@@ -4,6 +4,23 @@
 
 ---
 
+## Aşama 2 — GitHub'a yükleme ve yayın
+**Tarih:** 08.12.2026
+
+**İstek:** Oyunu GitHub'a yükle, link ver; oyunda her güncellemede GitHub'ı da güncelle. (Bu arada klasör adı "5 Piri Reis Reis Deniz" olarak değiştirildi.)
+
+**Yapılanlar:**
+- Depo oluşturuldu: `cemyurtlak/english-adventure-deniz` (Public).
+- Bütün dosyalar klasör yapısı korunarak yüklendi; GitHub Pages `main` dalından açıldı.
+- Yayın adresi: https://cemyurtlak.github.io/english-adventure-deniz/
+- README'ye oyun ve kaynak kod linkleri eklendi; DEVAM_NOTLARI'na "her güncellemede GitHub'ı da güncelle" kuralı eklendi.
+
+**Değişen dosyalar:** `README.md`, `GELISTIRME_GUNLUGU.md`, `DEVAM_NOTLARI.md`
+
+**Test durumu:** Yayındaki sayfa açıldı; Three.js ve bütün oyun kodları yüklendi, menü çalışıyor.
+
+---
+
 ## Aşama 1 — İlk sürüm: 4 bölümlü oyun
 **Tarih:** 08.12.2026
 

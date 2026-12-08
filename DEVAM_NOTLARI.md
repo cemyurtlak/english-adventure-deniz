@@ -5,6 +5,9 @@
 - Arayüz/yönergeler **Türkçe**, oyun içeriği (kelimeler, diyaloglar, başlıklar) **İngilizce**.
 - Her değişiklikten sonra `GELISTIRME_GUNLUGU.md` (yeni aşama, en üste), gerekirse `README.md` ve bu dosya güncellenir.
 - Önceki kayıtlar silinmez; aşama numarası son aşamadan devam eder.
+- **Her güncellemeden sonra GitHub'ı da güncelle** (Cem'in isteği). Depo: https://github.com/cemyurtlak/english-adventure-deniz · Yayın: https://cemyurtlak.github.io/english-adventure-deniz/ (GitHub Pages, `main` dalı, kök klasör).
+- Klasör: `C:\Users\Cem\Desktop\Yapay Zeka Projeleri\5 Piri Reis Reis Deniz`
+- Web arayüzünden yüklerken alt klasörler için `.../upload/main/css`, `.../upload/main/js`, `.../upload/main/js/lib` adresleri kullanılır; dosyaların yüklenmesi bitmeden "Commit changes"e basılmamalı (ilk denemede js commit'i bu yüzden boş gitmişti).
 
 ## Teknik kararlar ve nedenleri
 - **Klasik `<script>` etiketleri, ES modül yok:** `index.html` çift tıklamayla (file://) açılabilsin diye. Modüller file:// üzerinden tarayıcıda engellenir.

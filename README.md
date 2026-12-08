@@ -4,6 +4,9 @@
 
 İngilizce kelime ve diyalog öğreten, Three.js ile yapılmış 3B bir web oyunu. İnternet gerektirmez; tarayıcıda açılır.
 
+▶️ **Hemen oyna:** https://cemyurtlak.github.io/english-adventure-deniz/  
+📦 **Kaynak kod:** https://github.com/cemyurtlak/english-adventure-deniz
+
 ## Bölümler
 
 | Bölüm | Ne yapılıyor? |
