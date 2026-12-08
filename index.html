@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>English Adventure</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="stage"></canvas>
+
+<!-- ÜST ÇUBUK -->
+<div id="topbar" class="hidden">
+  <button id="btnHome" class="tb-btn" title="Ana menü">🏠</button>
+  <div id="tbTitle">English City</div>
+  <div class="tb-right">
+    <span id="tbStars" class="pill">⭐ 0</span>
+    <button id="btnSound" class="tb-btn" title="Ses">🔊</button>
+  </div>
+</div>
+
+<!-- ANA MENÜ -->
+<div id="menu" class="screen">
+  <div class="menu-inner">
+    <h1 class="logo">English <span>Adventure</span></h1>
+    <p class="sub">İngilizce öğren, şehri kur, odadan kaç, düello yap, dünyayı gez!</p>
+    <div class="name-row">
+      <label for="playerName">Adın:</label>
+      <input id="playerName" maxlength="14" placeholder="Adını yaz">
+      <span id="menuStars" class="pill big">⭐ 0</span>
+    </div>
+    <div class="cards">
+      <button class="card c-city" data-mode="city">
+        <div class="ci">🏙️</div><h2>English City</h2>
+        <p>Şehirde dolaş, kelimeleri bil, binaları aç!</p>
+        <div class="cprog" id="progCity"></div>
+      </button>
+      <button class="card c-escape" data-mode="escape">
+        <div class="ci">🚪</div><h2>Escape the Room</h2>
+        <p>Mektubu oku, bulmacaları çöz, şifreyle kaç!</p>
+        <div class="cprog" id="progEscape"></div>
+      </button>
+      <button class="card c-battle" data-mode="battle">
+        <div class="ci">⚔️</div><h2>Word Battle</h2>
+        <p>Arkadaşına ya da bilgisayara karşı kelime düellosu!</p>
+        <div class="cprog" id="progBattle"></div>
+      </button>
+      <button class="card c-world" data-mode="world">
+        <div class="ci">✈️</div><h2>Around the World</h2>
+        <p>Bilet al, otele yerleş, yemek sipariş et, ülkeleri tanı!</p>
+        <div class="cprog" id="progWorld"></div>
+      </button>
+    </div>
+    <p class="credit">Fikir ve tasarım: Deniz · 5. sınıf</p>
+  </div>
+</div>
+
+<!-- MOD HUD'LARI -->
+<div id="hud"></div>
+
+<!-- SORU PENCERESİ -->
+<div id="quiz" class="overlay hidden">
+  <div class="quiz-card">
+    <div class="quiz-head">
+      <span id="qTitle"></span>
+      <div id="qProg" class="qprog"></div>
+      <button id="qClose" class="qclose" title="Kapat">✕</button>
+    </div>
+    <div id="qBody" class="quiz-body"></div>
+    <div id="qFoot" class="quiz-foot"></div>
+  </div>
+</div>
+
+<!-- GENEL PENCERE -->
+<div id="modal" class="overlay hidden">
+  <div class="modal-card" id="modalCard"></div>
+</div>
+
+<div id="toast"></div>
+
+<script src="js/lib/three.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/city.js"></script>
+<script src="js/escape.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/world.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
